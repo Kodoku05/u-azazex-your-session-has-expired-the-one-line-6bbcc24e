@@ -11,3 +11,5 @@ if (!line.trim() || /[\r\n\u0085\u2028\u2029]/u.test(line) || characterCount < 1
 const outputDir = process.env.OUTPUT_DIR ?? '/output';
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, 'entry.txt'), line, 'utf8');
+
+// One line, 144 chars: the expired-session notice, rewritten to hurt.
